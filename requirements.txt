@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+qdrant-client
+sentence-transformers
+rank-bm25
+langgraph
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+beautifulsoup4
+streamlit
+ragas
+datasets
+pytest
